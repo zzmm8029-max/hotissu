@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": true,
+  "purchases_first_month": 2,
+  "reason_code": "convenience",
+  "reason": "Free, no signup, opens from KakaoTalk, and it shows the discount and when it was last checked. After my checkup I could see what's nearby in one screen instead of searching. I'd open it a couple of times.",
+  "objection": "Reviews are few and it focuses on places the maker checked, so the place I actually want to go to probably isn't listed. I'd still check the mom cafe for reviews first.",
+  "would_change_my_mind": "If it listed the places the Cheongju mom cafes already recommend near my OB clinic, with real reviews.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2000,
+  "price_too_expensive": 5000
+}

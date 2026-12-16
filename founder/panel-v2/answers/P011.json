@@ -1,0 +1,13 @@
+{
+  "id": "P011",
+  "buys": true,
+  "purchases_first_month": 2,
+  "reason_code": "price",
+  "reason": "공짜에 가입도 없고 링크 하나라서 검진 끝나고 근처 밥집 찾을 때 한번 열어볼 만해요. 할인 챙기는 사람한테는 잃을 게 없네요.",
+  "objection": "내가 가고 싶은 가게가 목록에 없을 것 같고, 후기도 적고 업소도 직접 확인한 곳 위주라 막상 쓸 데가 별로 없을 수 있어요.",
+  "would_change_my_mind": "내가 다니는 산부인과 근처 식당이 몇 곳 이상 실제로 올라와 있고, 최소 5%가 아니라 확실한 할인율이 적혀 있으면 계속 쓸 거예요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2,
+  "price_too_expensive": 4
+}

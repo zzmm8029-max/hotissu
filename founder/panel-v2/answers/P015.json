@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "링크 하나로 열리는 건 좋은데, 할인이 최소 5%라 외식할 때 큰 도움이 안 돼요. 어디 갈지는 어차피 남편이랑 후기 보고 정하니까 굳이 이 지도를 따로 열 일이 없을 것 같아요.",
+  "objection": "할인율이 5% 정도면 아낄 돈이 거의 없는데, 후기도 적고 업소도 얼마 없으면 일부러 찾아볼 이유가 없어요.",
+  "would_change_my_mind": "집 근처에 실제로 10% 이상 주는 식당이 여러 곳 있고 최근 확인 날짜가 믿을 만하면 한 번은 열어볼 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

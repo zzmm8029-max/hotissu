@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "주말에 가족이랑 가는 데는 보통 정해져 있고, 혜택 찾아보려고 따로 뭘 열어보진 않아요. 산모수첩 보여주면 되는 건 이미 알고 있고, 5% 정도 할인 때문에 지도까지 볼 것 같진 않아요.",
+  "objection": "시청 사이트에서 확인하면 되지 않나 싶어요. 비공식이라 정보가 맞는지도 모르겠고, 굳이 링크를 저장해서 쓸 이유가 없어요.",
+  "would_change_my_mind": "남편이나 맘카페 단톡에서 다들 이걸로 보고 간다고 하거나, 가려던 가게에서 할인이 큰 걸 바로 알려주면 한번 열어볼 수도 있어요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": true,
+  "purchases_first_month": 2,
+  "reason_code": "convenience",
+  "reason": "무료고 가입도 없어서 링크 한 번 열어보는 건 부담이 없어요. 입덧 때문에 먹을 수 있는 데를 찾아다니는데 지도에서 청주페이 되는지랑 할인율을 한눈에 보면 검색하는 수고는 줄 것 같아요.",
+  "objection": "할인율이 최소 5%라 어차피 큰 도움이 안 돼요. 후기도 아직 적고 비공식이라, 가게마다 실제로 해주는지 믿기 어려워요.",
+  "would_change_my_mind": "10% 이상 주는 가게나 청주페이 같이 쓸 수 있는 가게가 많이 모여 있고, 입덧할 때 먹을 만한 메뉴 후기가 있으면 계속 쓸 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

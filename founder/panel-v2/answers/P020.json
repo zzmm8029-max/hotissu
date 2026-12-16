@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "나는 집 근처 가던 가게만 가는데, 할인도 최소 5%라 일부러 지도 열어 새 가게 찾아갈 만큼은 아니에요. 맘카페랑 네이버 지도로 이미 충분하고요.",
+  "objection": "5% 할인이면 큰 도움이 안 되고, 후기도 적고 비공식이라 정보가 맞는지 믿기 어려워요. 괜히 갔다가 정보 틀리면 나만 손해예요.",
+  "would_change_my_mind": "우리 동네 단골 가게들이 이미 올라 있고 할인이 10% 이상이거나 청주페이로 확실히 되는 곳이 많다고 맘카페에서 검증되면 한번 저장해 볼게요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2,
+  "price_too_expensive": 5
+}

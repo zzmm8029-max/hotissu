@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": true,
+  "purchases_first_month": 2,
+  "reason_code": "convenience",
+  "reason": "앱 설치도 가입도 없이 카카오톡 링크로 바로 열리고 무료라서 한번 눌러보는 건 부담이 없어요. 주말에 남편이랑 외식할 때 근처에 할인되는 데 있나 보는 용도로는 쓸 것 같아요.",
+  "objection": "내가 가고 싶은 가게가 목록에 없을 것 같고, 할인율이 최소 5%라 별로 안 클 수도 있어요. 후기도 적고 비공식이라 정보가 맞는지 모르겠어요.",
+  "would_change_my_mind": "자주 가는 동네 식당이나 카페가 여러 곳 올라와 있고 할인이 5%보다 확실히 크다는 걸 첫 화면에서 바로 확인할 수 있으면 더 자주 쓸 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

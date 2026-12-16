@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": true,
+  "purchases_first_month": 2,
+  "reason_code": "convenience",
+  "reason": "링크 하나로 열리고 가입도 없으면 부담이 없고, 산부인과 검진 갔다가 근처에서 한 번에 밥 먹을 곳을 찾기엔 편해 보여요. 어차피 무료라 검진 날 한두 번은 열어볼 것 같아요.",
+  "objection": "시청 사이트에서 확인하면 되는 거 아닌가 싶고, 비공식이라 정보가 최신인지 믿어도 되나 걱정돼요. 후기도 아직 없고요.",
+  "would_change_my_mind": "청주시 공식 사이트보다 확실히 빠르고 정확하다는 걸 직접 써보고 알게 되거나, 가는 길에 있는 업소 후기가 몇 개라도 있으면 더 쓸 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

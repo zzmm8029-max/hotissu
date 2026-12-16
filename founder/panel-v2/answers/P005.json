@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": true,
+  "purchases_first_month": 2,
+  "reason_code": "convenience",
+  "reason": "공짜고 가입도 없고 링크 하나면 되니까 한번 열어볼 것 같아요. 시청 사이트는 목록만 있고 불편한데 지도에서 할인율이랑 청주페이 되는지 바로 보이면 검진 끝나고 밥 먹을 곳 고를 때 쓸 만해요.",
+  "objection": "비공식이라 정보가 틀리면 가게까지 가서 헛걸음할 수 있고, 후기도 적어서 시청 사이트나 네이버 지도보다 나은지 아직 모르겠어요.",
+  "would_change_my_mind": "맘카페에서 실제로 써봤다는 후기가 몇 개 보이거나, 내 동네 업소가 최신 날짜로 정확히 나와 있으면 더 자주 쓸 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2,
+  "price_too_expensive": 4
+}

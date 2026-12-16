@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "시청 사이트나 네이버 지도에서 이미 확인되는 정보인데 비공식 지도를 따로 쓸 이유를 모르겠어요. 후기도 거의 없다니 맘카페 후기를 보고 정하는 저한테는 믿을 근거가 부족해요.",
+  "objection": "비공식이라 정보가 맞는지 모르겠고, 후기가 없으면 맘카페에서 보는 것보다 못해요. 시청 사이트와 뭐가 다른지도 잘 모르겠어요.",
+  "would_change_my_mind": "청주 맘카페에서 실제로 써본 엄마들의 후기가 여러 개 올라오고, 가게 정보가 시청 목록보다 정확하고 최신이라는 게 확인되면 한번 써볼게요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2,
+  "price_too_expensive": 5
+}
