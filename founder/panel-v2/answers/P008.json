@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "검진 끝나고 늘 가던 단골집에서 먹는데, 지도를 열어서 새 가게를 찾아갈 일이 별로 없어요. 할인 5%면 큰 금액도 아니고요.",
+  "objection": "산모수첩 꺼내서 임산부라고 확인받을 때 눈치 보이는 게 제일 싫은데, 지도가 그 부담을 없애주는 건 아니잖아요. 그리고 후기도 아직 적고요.",
+  "would_change_my_mind": "내가 다니는 산부인과 바로 옆에 단골집 수준으로 믿을 만한 가게가 올라와 있고, 산모수첩 안 보여줘도 되거나 눈치 안 보고 쓸 수 있는 방식이 있다면 한번 써볼 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

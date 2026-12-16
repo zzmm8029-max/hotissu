@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Noah",
+  "age": 40,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 26000,
+  "behaviour": "할인 찾기형",
+  "behaviour_how": "쿠폰·지역화폐·할인을 챙겨서 쓴다.",
+  "objection": "혜택 정보가 최신이 아닐까 걱정된다",
+  "habit": "남편이나 가족과 주말에 외식한다"
+ },
+ {
+  "id": "P002",
+  "name": "Esme",
+  "age": 34,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 38000,
+  "behaviour": "집 근처 단골형",
+  "behaviour_how": "가던 곳만 가고 새로운 곳은 잘 안 찾는다.",
+  "objection": "새 앱을 깔 만큼 혜택이 큰가?",
+  "habit": "남편이나 가족과 주말에 외식한다"
+ },
+ {
+  "id": "P003",
+  "name": "Felix",
+  "age": 39,
+  "segment": "임신 중인 둘째 이상 엄마",
+  "income": 29000,
+  "behaviour": "할인 찾기형",
+  "behaviour_how": "쿠폰·지역화폐·할인을 챙겨서 쓴다.",
+  "objection": "할인율이 5% 정도라 큰 도움이 안 된다",
+  "habit": "입덧 때문에 먹을 수 있는 메뉴를 찾아다닌다"
+ },
+ {
+  "id": "P004",
+  "name": "Luis",
+  "age": 37,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 40000,
+  "behaviour": "집 근처 단골형",
+  "behaviour_how": "가던 곳만 가고 새로운 곳은 잘 안 찾는다.",
+  "objection": "가고 싶은 가게가 목록에 없을 것 같다",
+  "habit": "남편이나 가족과 주말에 외식한다"
+ },
+ {
+  "id": "P005",
+  "name": "Ben",
+  "age": 34,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 43000,
+  "behaviour": "할인 찾기형",
+  "behaviour_how": "쿠폰·지역화폐·할인을 챙겨서 쓴다.",
+  "objection": "시청 사이트에서 확인하면 되지 않나?",
+  "habit": "네이버 지도와 지역 맘카페를 자주 본다"
+ },
+ {
+  "id": "P006",
+  "name": "Bilal",
+  "age": 39,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 41000,
+  "behaviour": "맘카페·후기 확인형",
+  "behaviour_how": "지역 맘카페와 후기를 보고 갈 곳을 정한다.",
+  "objection": "시청 사이트에서 확인하면 되지 않나?",
+  "habit": "네이버 지도와 지역 맘카페를 자주 본다"
+ },
+ {
+  "id": "P007",
+  "name": "Gabriel",
+  "age": 28,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 33000,
+  "behaviour": "몸이 힘들어 외출 최소형",
+  "behaviour_how": "입덧과 피로로 외출이 줄고, 가는 곳에서 한 번에 해결하고 싶다.",
+  "objection": "할인율이 5% 정도라 큰 도움이 안 된다",
+  "habit": "산부인과 정기검진 후에 근처에서 식사한다"
+ },
+ {
+  "id": "P008",
+  "name": "Fatima",
+  "age": 31,
+  "segment": "출산 후 1년 이내 엄마",
+  "income": 37000,
+  "behaviour": "집 근처 단골형",
+  "behaviour_how": "가던 곳만 가고 새로운 곳은 잘 안 찾는다.",
+  "objection": "매장에서 임산부 확인할 때 눈치가 보인다",
+  "habit": "산부인과 정기검진 후에 근처에서 식사한다"
+ },
+ {
+  "id": "P009",
+  "name": "Talia",
+  "age": 29,
+  "segment": "임신 중인 둘째 이상 엄마",
+  "income": 50000,
+  "behaviour": "새 앱 설치 꺼리는 형",
+  "behaviour_how": "이미 앱이 많아서 새 앱 설치를 꺼린다.",
+  "objection": "매장에서 임산부 확인할 때 눈치가 보인다",
+  "habit": "네이버 지도와 지역 맘카페를 자주 본다"
+ },
+ {
+  "id": "P010",
+  "name": "Ezra",
+  "age": 26,
+  "segment": "임신 중인 둘째 이상 엄마",
+  "income": 55000,
+  "behaviour": "맘카페·후기 확인형",
+  "behaviour_how": "지역 맘카페와 후기를 보고 갈 곳을 정한다.",
+  "objection": "가고 싶은 가게가 목록에 없을 것 같다",
+  "habit": "산부인과 정기검진 후에 근처에서 식사한다"
+ },
+ {
+  "id": "P011",
+  "name": "Mateo",
+  "age": 40,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 28000,
+  "behaviour": "할인 찾기형",
+  "behaviour_how": "쿠폰·지역화폐·할인을 챙겨서 쓴다.",
+  "objection": "가고 싶은 가게가 목록에 없을 것 같다",
+  "habit": "산부인과 정기검진 후에 근처에서 식사한다"
+ },
+ {
+  "id": "P012",
+  "name": "June",
+  "age": 32,
+  "segment": "출산 후 1년 이내 엄마",
+  "income": 33000,
+  "behaviour": "몸이 힘들어 외출 최소형",
+  "behaviour_how": "입덧과 피로로 외출이 줄고, 가는 곳에서 한 번에 해결하고 싶다.",
+  "objection": "새 앱을 깔 만큼 혜택이 큰가?",
+  "habit": "네이버 지도와 지역 맘카페를 자주 본다"
+ },
+ {
+  "id": "P013",
+  "name": "Freya",
+  "age": 27,
+  "segment": "임신 중인 둘째 이상 엄마",
+  "income": 40000,
+  "behaviour": "정보 무관심형",
+  "behaviour_how": "혜택이 있어도 따로 찾아보지는 않는다.",
+  "objection": "시청 사이트에서 확인하면 되지 않나?",
+  "habit": "남편이나 가족과 주말에 외식한다"
+ },
+ {
+  "id": "P014",
+  "name": "Arjun",
+  "age": 26,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 42000,
+  "behaviour": "맘카페·후기 확인형",
+  "behaviour_how": "지역 맘카페와 후기를 보고 갈 곳을 정한다.",
+  "objection": "개인정보(임신 정보)를 앱에 올리는 게 꺼려진다",
+  "habit": "네이버 지도와 지역 맘카페를 자주 본다"
+ },
+ {
+  "id": "P015",
+  "name": "Sienna",
+  "age": 32,
+  "segment": "출산 후 1년 이내 엄마",
+  "income": 34000,
+  "behaviour": "새 앱 설치 꺼리는 형",
+  "behaviour_how": "이미 앱이 많아서 새 앱 설치를 꺼린다.",
+  "objection": "할인율이 5% 정도라 큰 도움이 안 된다",
+  "habit": "남편이나 가족과 주말에 외식한다"
+ },
+ {
+  "id": "P016",
+  "name": "Luca",
+  "age": 30,
+  "segment": "출산 후 1년 이내 엄마",
+  "income": 31000,
+  "behaviour": "맘카페·후기 확인형",
+  "behaviour_how": "지역 맘카페와 후기를 보고 갈 곳을 정한다.",
+  "objection": "가고 싶은 가게가 목록에 없을 것 같다",
+  "habit": "입덧 때문에 먹을 수 있는 메뉴를 찾아다닌다"
+ },
+ {
+  "id": "P017",
+  "name": "Jasper",
+  "age": 26,
+  "segment": "임신 초기~중기 (첫째)",
+  "income": 26000,
+  "behaviour": "새 앱 설치 꺼리는 형",
+  "behaviour_how": "이미 앱이 많아서 새 앱 설치를 꺼린다.",
+  "objection": "가고 싶은 가게가 목록에 없을 것 같다",
+  "habit": "남편이나 가족과 주말에 외식한다"
+ },
+ {
+  "id": "P018",
+  "name": "Maeve",
+  "age": 27,
+  "segment": "임신 중인 둘째 이상 엄마",
+  "income": 31000,
+  "behaviour": "정보 무관심형",
+  "behaviour_how": "혜택이 있어도 따로 찾아보지는 않는다.",
+  "objection": "시청 사이트에서 확인하면 되지 않나?",
+  "habit": "남편이나 가족과 주말에 외식한다"
+ },
+ {
+  "id": "P019",
+  "name": "Chloe",
+  "age": 34,
+  "segment": "임신 중인 둘째 이상 엄마",
+  "income": 31000,
+  "behaviour": "몸이 힘들어 외출 최소형",
+  "behaviour_how": "입덧과 피로로 외출이 줄고, 가는 곳에서 한 번에 해결하고 싶다.",
+  "objection": "시청 사이트에서 확인하면 되지 않나?",
+  "habit": "남편이나 가족과 주말에 외식한다"
+ },
+ {
+  "id": "P020",
+  "name": "Poppy",
+  "age": 34,
+  "segment": "임신 중인 둘째 이상 엄마",
+  "income": 43000,
+  "behaviour": "집 근처 단골형",
+  "behaviour_how": "가던 곳만 가고 새로운 곳은 잘 안 찾는다.",
+  "objection": "할인율이 5% 정도라 큰 도움이 안 된다",
+  "habit": "네이버 지도와 지역 맘카페를 자주 본다"
+ }
+]
