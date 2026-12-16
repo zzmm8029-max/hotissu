@@ -1,0 +1,13 @@
+{
+  "id": "P010",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "병원 갔다가 밥 먹을 곳은 맘카페 후기 보고 정하는데, 할인 목록에 내가 가고 싶은 가게가 있을 것 같지 않아요. 시청 목록 한 번 보면 되는 거라 앱까지 깔 필요는 못 느껴요.",
+  "objection": "가고 싶은 가게가 목록에 없을 것 같고, 결국 맘카페 후기가 우선이라 할인 때문에 가게를 바꾸진 않을 것 같아요. 매장에서 수첩 꺼내 보여주는 것도 번거롭고요.",
+  "would_change_my_mind": "맘카페 후기가 같이 붙어 있고, 병원 근처의 괜찮은 식당이 여러 곳 확실히 들어 있다면 한번 써볼 수 있어요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

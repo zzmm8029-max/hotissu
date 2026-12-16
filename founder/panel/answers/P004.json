@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "We just go to the same places near home on weekends, so I'd rarely open a new app to find somewhere different. Free is fine, but I'd probably forget about it.",
+  "objection": "The places I actually go to are probably not on the list, so it would be one more app I never use.",
+  "would_change_my_mind": "Seeing that my regular neighborhood restaurants are already on it, or getting an alert when a place near my home joins.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2,
+  "price_too_expensive": 5
+}

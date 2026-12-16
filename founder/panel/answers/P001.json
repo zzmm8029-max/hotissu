@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": true,
+  "purchases_first_month": 3,
+  "reason_code": "price",
+  "reason": "무료고 할인 있는 가게를 지도로 바로 찾을 수 있으면 외식할 때 편할 것 같아요. 설치해서 주말 외식 전에 몇 번 열어볼 듯해요.",
+  "objection": "혜택 정보가 최신이 아닐까 걱정돼요. 갔는데 할인이 없어졌거나 폐업했으면 헛걸음이니까요.",
+  "would_change_my_mind": "업소 정보가 최근에 갱신된 날짜가 보이고, 틀리면 바로 신고할 수 있으면 더 믿고 쓸 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}
