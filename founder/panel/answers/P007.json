@@ -1,0 +1,13 @@
+{
+  "id": "P007",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "할인율이 5% 정도라 밥 한 끼 먹어도 몇백 원 아끼는 정도예요. 그걸 보자고 앱을 새로 깔 이유는 없어 보여요.",
+  "objection": "혜택 자체가 작은데 매장에서 임산부 수첩이랑 신분증을 꺼내 보여주는 것도 번거로워요. 입덧 때문에 외출도 줄었고, 병원 다녀온 뒤엔 가까운 곳에서 그냥 먹어요. 앱으로 찾아 돌아다닐 일이 거의 없어요.",
+  "would_change_my_mind": "병원 근처 식당이나 카페처럼 내가 실제로 가는 곳이 지도에 많이 나오고, 할인이 10~20%는 되거나 포인트 같은 다른 혜택이 붙으면 써볼 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1,
+  "price_too_expensive": 3
+}

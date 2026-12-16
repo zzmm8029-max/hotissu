@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I go to the same places near my house after my checkup, so I don't need a map to find new shops. And the discount still means showing my 수첩 at the counter, which is the part I don't like.",
+  "objection": "The app doesn't fix what bothers me, which is the awkward moment of proving I'm a mom at the register. I'd also have to go somewhere new for a small discount, and I don't do that.",
+  "would_change_my_mind": "If my usual places near the hospital and home were already on it, and I could show proof on my phone without anyone staring, I might open it.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2,
+  "price_too_expensive": 5
+}

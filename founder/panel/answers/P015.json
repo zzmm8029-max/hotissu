@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already have too many apps and I don't want to install another one just for a discount of about 5%. Mostly we eat out on weekends and I'd just show my 수첩 if a place has the sticker.",
+  "objection": "A new app install for a small discount isn't worth it. I could just search the city website once and remember the few places near us.",
+  "would_change_my_mind": "If it worked as a web page or inside an app I already use (like Naver map or KakaoTalk) with no install, I'd probably check it.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

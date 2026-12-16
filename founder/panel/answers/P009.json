@@ -1,0 +1,13 @@
+{
+  "id": "P009",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "이미 앱이 너무 많아서 새로 깔기 싫고, 어차피 네이버 지도랑 맘카페에서 업소 정보는 찾아봐요. 할인 보여주는 건 지금이랑 똑같이 매장에서 임산부 증명해야 하는 거라 달라지는 게 별로 없어요.",
+  "objection": "앱을 깔아도 결국 가게 가서 임산부 수첩 보여줘야 하는데 그때 눈치 보이는 건 그대로예요. 목록 찾는 불편 하나 줄이자고 앱 하나 더 까는 건 안 맞아요.",
+  "would_change_my_mind": "앱 설치 없이 네이버 지도에서 바로 보이거나 맘카페에 정리돼 올라오면 볼 것 같아요. 아니면 증명 없이 앱 화면만 보여줘도 되면요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

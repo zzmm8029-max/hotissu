@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "trust",
+  "reason": "임신 사실을 앱에 올리는 게 꺼려지고, 어차피 맘카페나 네이버 지도에서 후기 보고 갈 곳을 정해요. 할인 업소 목록 때문에 앱을 새로 깔 정도는 아니에요.",
+  "objection": "임신 정보 같은 개인정보를 앱에 넣는 게 찝찝하고, 할인 폭이 얼마나 되는지도 모르겠어요. 후기 없는 업소 목록만으로는 믿고 가기 어려워요.",
+  "would_change_my_mind": "가입이나 임신 정보 입력 없이 쓸 수 있고, 네이버 지도나 맘카페에서 업소 후기와 실제 할인 내용을 같이 볼 수 있다면 써볼 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2000,
+  "price_too_expensive": 4000
+}

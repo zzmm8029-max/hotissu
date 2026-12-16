@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "임신 중에 일부러 할인 찾아보는 편이 아니라서 앱까지 깔 일은 없을 것 같아요. 주말에 가족이랑 가는 식당에서 마침 할인 되면 좋지만, 그걸 위해 앱을 열진 않아요.",
+  "objection": "시청 사이트에서 확인하면 되는데 굳이 앱을 따로 깔아야 하나 싶고, 어차피 수첩 보여줘야 하는 건 똑같으니 달라지는 게 별로 없어 보여요.",
+  "would_change_my_mind": "가게 앞이나 식당에서 QR로 바로 뜨거나, 근처 갈 때 알림이 알아서 와서 내가 찾아보지 않아도 되면 써볼 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

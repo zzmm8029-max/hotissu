@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "입덧에 피곤해서 외출도 거의 안 하고, 가는 곳도 늘 가던 데뿐이라 할인 가게를 따로 찾아다닐 일이 별로 없어요. 필요하면 시청 사이트에서 보면 되니까 앱을 새로 깔 이유를 못 느껴요.",
+  "objection": "어차피 시청 사이트에 있는 목록을 다시 정리한 것뿐이고, 할인 폭이 얼마나 되는지도 모르겠어요. 참여 업소가 적거나 정보가 오래됐으면 깔아도 쓸 일이 없을 것 같아요.",
+  "would_change_my_mind": "우리 동네와 자주 가는 식당, 병원 근처에 할인 업소가 실제로 많고 할인 내용이 최신으로 유지된다는 걸 보여주면 써볼게요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 2,
+  "price_too_expensive": 4
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "앱이 이미 너무 많아서 새로 깔기 싫어요. 주말에 남편이랑 가는 가게는 거의 정해져 있는데, 거기가 목록에 있을지도 모르겠고요.",
+  "objection": "가고 싶은 가게가 목록에 없을 것 같은데, 그걸 보려고 앱까지 설치하긴 귀찮아요. 어차피 가게에서 수첩 보여주면 되는 건 똑같고요.",
+  "would_change_my_mind": "앱 설치 없이 카카오톡이나 네이버 지도에서 바로 볼 수 있거나, 우리 동네 자주 가는 가게가 여러 곳 들어 있다는 걸 미리 확인할 수 있으면 써볼 것 같아요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}

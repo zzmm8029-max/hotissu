@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "I already look at Naver Map and the local mom cafe to decide where to go, and the discount list is on the city site anyway. I probably wouldn't install another app just for this.",
+  "objection": "It is the same city list I can already find, so why a new app? I would worry it isn't updated and that shops listed there no longer honor the discount, and the mom cafe reviews would tell me that better.",
+  "would_change_my_mind": "If it showed real mom-cafe-style reviews or recent confirmations that each shop still gives the discount, or if it were built into Naver Map so I did not need to install anything.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1,
+  "price_too_expensive": 3
+}

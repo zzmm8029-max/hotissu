@@ -1,0 +1,13 @@
+{
+  "id": "P005",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "무료라 부담은 없는데, 이미 네이버 지도랑 맘카페에서 찾아보는데 앱을 또 깔 이유가 잘 안 보여요. 시청 사이트 목록 한 번 훑어보면 되는 거라 굳이요.",
+  "objection": "임산부 할인이 가게마다 얼마나 되는지, 쓸 만한 곳이 몇 군데나 되는지 모르겠고, 네이버 지도에서 이미 보이는 걸 앱 하나 더 깔아서 볼 정도의 차이인지 의문이에요.",
+  "would_change_my_mind": "네이버 지도나 맘카페에서는 안 나오는 실제로 쓸 만한 할인 업소가 많고, 쿠폰이나 지역화폐 혜택까지 한곳에서 같이 보여주면 깔아볼게요.",
+  "price_too_cheap": 0,
+  "price_cheap": 0,
+  "price_expensive": 1000,
+  "price_too_expensive": 3000
+}
