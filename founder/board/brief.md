@@ -11,3 +11,10 @@
 - Identity proof: users show a pregnancy handbook (임산부 수첩), a large-family card (다둥이카드) or a veterans' certificate (국가유공자증). Whether shown in-app or at the counter is undecided.
 - Solo founder. No stated budget figure, no signed stores, no partnership with the city or institutions mentioned.
 - Do not assume any market size, competitor or cost figure; name them as open questions.
+
+## Update after competitor research (see founder/competitors.md for sources)
+- Cheongju city already runs "임산부 행복업소 모아(母兒)모아": pregnant women only, participating shops list published on the city website by district, discount at least 5% (method at each shop's discretion), shops range includes restaurants, bakeries, beauty; hospitals not confirmed. Reported ~250 shops (one district page shows 101; dates differ). The city is also working on publicizing it. No dedicated app was found.
+- Veterans: a national government-backed app "모두의 보훈마켓" already offers verified veterans discounts (about 1M business sites eligible, reported).
+- Large families: no Cheongju-specific program was found in search (not proven absent).
+- All competitors found are free to the user. Reviews/complaints were not collected.
+- The founder's possible sharper idea: start with pregnant women only and make Moamoa benefits easy to find (map/search) in an app.
